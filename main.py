@@ -6,6 +6,8 @@ from typing import Optional
 import os
 from dotenv import load_dotenv
 
+import utils.transport
+import utils.session
 app = FastAPI()
 load_dotenv()
 
